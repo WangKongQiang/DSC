@@ -13,3 +13,7 @@ _________________________________Processing  |  Timeline________________________
                        Experiment completed. |  November 19th, 2026   
 
                     Begin writing the paper. |  November 29th, 2026  
+
+                 Complete the paper writing. |  December 5th, 2026
+
+               Start proofreading the paper. |  December 6th, 2026
