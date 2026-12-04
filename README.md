@@ -6,7 +6,7 @@ This paper will present the most advanced model for discovering the semantics of
 
 _______________________Processing  |  Timeline_______________________
       
- Generation of experimental framework ideas. | October 20th, 2026
+ Generation of experimental framework ideas. |  October 20th, 2026
 
                        Start the experiment. |  November 1st, 2026       
              
