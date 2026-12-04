@@ -8,8 +8,8 @@ _______________________Processing  |  Timeline_______________________
       
  Generation of experimental framework ideas. | October 20th, 2026
 
-             Start the experiment. |  November 1st, 2026       
+                       Start the experiment. |  November 1st, 2026       
              
-             Experiment completed. |  November 19th, 2026   
+                       Experiment completed. |  November 19th, 2026   
 
-          Begin writing the paper. |  November 29th, 2026  
+                    Begin writing the paper. |  November 29th, 2026  
