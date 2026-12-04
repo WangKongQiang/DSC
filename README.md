@@ -4,7 +4,7 @@ Project code for DSC: Dual-level Supporting Clustering with Contrastive Learning
 This paper will present the most advanced model for discovering the semantics of multimodal utterances. we introduce a dual-level contrastive learning strategy that jointly exploits instance-level discrimination and cluster-level semantic relationships. The experiment was conducted on three multimodal clustering datasets, and consistent results demonstrated that our method achieved the state-of-the-art level.
 
 
-_______________________Processing  |  Timeline_______________________
+_________________________________Processing  |  Timeline_________________________________
       
  Generation of experimental framework ideas. |  October 20th, 2026
 
