@@ -19,3 +19,12 @@ _________________________________Processing  |  Timeline________________________
                  Complete the paper writing. |  December 5th, 2026
 
                Start proofreading the paper. |  December 6th, 2026
+
+     Complete the proofreading of the paper. |  December 10th, 2026
+
+ Submission of the first draft of the paper. |  December 11th, 2026
+
+Begin organizing the code for the paper project. | December 12th, 2026
+
+ 
+               
